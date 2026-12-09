@@ -1,0 +1,29 @@
+html,body,div,ul,ol,li,dl,dt,dd,h1,h3,h4,h5,h6,pre,form,p,blockquote,fieldset,input { margin: 0; padding: 0; list-style:none; }
+
+img { border:0; }
+
+h3,h4,h5,h6,p { margin-top:0; padding:0; }
+
+
+h1 {font-size: 0.8em;
+    text-transform: uppercase; }
+
+
+h2 {font-size: 0.8em;
+    text-transform: uppercase; }
+
+
+
+hr { height: 1px; border: 1px dotted #000; background: none; }
+
+a { text-decoration: underline; }
+
+a:hover{ text-decoration:none; }
+
+.left { float:left; }
+
+.right { float:right; }
+
+.center { text-align:center; }
+
+.clr { clear:both }
